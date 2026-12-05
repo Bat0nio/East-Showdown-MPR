@@ -9,6 +9,6 @@ dependencies={
 	"East Showdown"
 }
 picture="thumbnail.png"
-supported_version="1.19.*"
+supported_version="1.20.*"
 path="C:/Users/Tvike/Documents/GitHub/East-Showdown-MPR"
 remote_file_id="3240258896"

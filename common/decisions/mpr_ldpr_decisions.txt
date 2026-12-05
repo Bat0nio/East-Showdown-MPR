@@ -31,7 +31,7 @@ MPR_LDPR_DRAFT = {
 				producer = DPR
 			}
 			add_equipment_to_stockpile = {
-				type = infantry_uniform_vsr84_butan
+				type = uniform_vsr84_butan_equipment
 				amount = 1000
 				producer = LPR 
 			}
